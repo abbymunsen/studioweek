@@ -21,88 +21,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:kiln-studio-f4c1f16e@studioweek
-DTSTAMP:20261116T200142Z
-DTSTART;TZID=America/New_York:20261116T190000
-DTEND;TZID=America/New_York:20261116T200000
-SUMMARY:Contemporary Flow — KLN
-LOCATION:Kiln Studio\, 98 9th St\, Brooklyn\, NY
-DESCRIPTION:Teacher: S. Nakamura\nBook: https://booking.example/demo-api/1/
- 2026-11-16-ca5669ca
-URL:https://booking.example/demo-api/1/2026-11-16-ca5669ca
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Leave for Contemporary Flow
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ferry-st-dance-65e511bb@studioweek
-DTSTAMP:20261116T200142Z
-DTSTART;TZID=America/New_York:20261117T180000
-DTEND;TZID=America/New_York:20261117T191500
-SUMMARY:Ballet Technique III — FER
-LOCATION:Ferry St Dance\, 68 Ferry St\, Brooklyn\, NY
-DESCRIPTION:Teacher: L. Barnes\nBook: https://booking.example/demo-scrape/3
- /2026-11-17-6a5c5cb7
-URL:https://booking.example/demo-scrape/3/2026-11-17-6a5c5cb7
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Leave for Ballet Technique III
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:northline-movement-7af56111@studioweek
-DTSTAMP:20261116T200142Z
-DTSTART;TZID=America/New_York:20261117T180000
-DTEND;TZID=America/New_York:20261117T190000
-SUMMARY:Hip Hop Grooves — NRT
-LOCATION:Northline Movement\, 214 Wyckoff Ave\, Brooklyn\, NY
-DESCRIPTION:Teacher: T. Whitfield\nBook: https://booking.example/demo-scrap
- e/0/2026-11-17-345950a2
-URL:https://booking.example/demo-scrape/0/2026-11-17-345950a2
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Leave for Hip Hop Grooves
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:northline-movement-edd41884@studioweek
-DTSTAMP:20261116T200142Z
-DTSTART;TZID=America/New_York:20261119T193000
-DTEND;TZID=America/New_York:20261119T203000
-SUMMARY:Hip Hop Choreo — NRT
-LOCATION:Northline Movement\, 214 Wyckoff Ave\, Brooklyn\, NY
-DESCRIPTION:Teacher: T. Whitfield\nBook: https://booking.example/demo-scrap
- e/0/2026-11-19-f0b49bef
-URL:https://booking.example/demo-scrape/0/2026-11-19-f0b49bef
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Leave for Hip Hop Choreo
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:meridian-yoga-4486fb31@studioweek
-DTSTAMP:20261116T200142Z
-DTSTART;TZID=America/New_York:20261122T100000
-DTEND;TZID=America/New_York:20261122T111500
-SUMMARY:Slow Sunday Flow — MRD
-LOCATION:Meridian Yoga\, 480 Amsterdam Ave\, New York\, NY
-DESCRIPTION:Teacher: R. Okonjo\nBook: https://booking.example/demo-api/4/20
- 26-11-22-6f0e8bc0
-URL:https://booking.example/demo-api/4/2026-11-22-6f0e8bc0
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Leave for Slow Sunday Flow
-TRIGGER:-PT10M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:kiln-studio-92bde6c8@studioweek
-DTSTAMP:20261116T200142Z
+DTSTAMP:20261123T215451Z
 DTSTART;TZID=America/New_York:20261123T190000
 DTEND;TZID=America/New_York:20261123T200000
 SUMMARY:Contemporary Flow — KLN
@@ -118,7 +38,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ferry-st-dance-b1660274@studioweek
-DTSTAMP:20261116T200142Z
+DTSTAMP:20261123T215451Z
 DTSTART;TZID=America/New_York:20261124T180000
 DTEND;TZID=America/New_York:20261124T191500
 SUMMARY:Ballet Technique III — FER
@@ -134,7 +54,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:northline-movement-69e172a1@studioweek
-DTSTAMP:20261116T200142Z
+DTSTAMP:20261123T215451Z
 DTSTART;TZID=America/New_York:20261124T180000
 DTEND;TZID=America/New_York:20261124T190000
 SUMMARY:Hip Hop Grooves — NRT
@@ -150,7 +70,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:northline-movement-d55345d0@studioweek
-DTSTAMP:20261116T200142Z
+DTSTAMP:20261123T215451Z
 DTSTART;TZID=America/New_York:20261126T193000
 DTEND;TZID=America/New_York:20261126T203000
 SUMMARY:Hip Hop Choreo — NRT
@@ -166,7 +86,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:meridian-yoga-00b376ca@studioweek
-DTSTAMP:20261116T200142Z
+DTSTAMP:20261123T215451Z
 DTSTART;TZID=America/New_York:20261129T100000
 DTEND;TZID=America/New_York:20261129T111500
 SUMMARY:Slow Sunday Flow — MRD
@@ -182,7 +102,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kiln-studio-f20c5992@studioweek
-DTSTAMP:20261116T200142Z
+DTSTAMP:20261123T215451Z
 DTSTART;TZID=America/New_York:20261130T190000
 DTEND;TZID=America/New_York:20261130T200000
 SUMMARY:Contemporary Flow — KLN
@@ -198,7 +118,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ferry-st-dance-00a332f4@studioweek
-DTSTAMP:20261116T200142Z
+DTSTAMP:20261123T215451Z
 DTSTART;TZID=America/New_York:20261201T180000
 DTEND;TZID=America/New_York:20261201T191500
 SUMMARY:Ballet Technique III — FER
@@ -214,7 +134,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:northline-movement-f49c8f91@studioweek
-DTSTAMP:20261116T200142Z
+DTSTAMP:20261123T215451Z
 DTSTART;TZID=America/New_York:20261201T180000
 DTEND;TZID=America/New_York:20261201T190000
 SUMMARY:Hip Hop Grooves — NRT
@@ -230,7 +150,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:northline-movement-a9ad751e@studioweek
-DTSTAMP:20261116T200142Z
+DTSTAMP:20261123T215451Z
 DTSTART;TZID=America/New_York:20261203T193000
 DTEND;TZID=America/New_York:20261203T203000
 SUMMARY:Hip Hop Choreo — NRT
@@ -246,7 +166,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:meridian-yoga-4c54acef@studioweek
-DTSTAMP:20261116T200142Z
+DTSTAMP:20261123T215451Z
 DTSTART;TZID=America/New_York:20261206T100000
 DTEND;TZID=America/New_York:20261206T111500
 SUMMARY:Slow Sunday Flow — MRD
@@ -254,6 +174,86 @@ LOCATION:Meridian Yoga\, 480 Amsterdam Ave\, New York\, NY
 DESCRIPTION:Teacher: R. Okonjo\nBook: https://booking.example/demo-api/4/20
  26-12-06-45dd515f
 URL:https://booking.example/demo-api/4/2026-12-06-45dd515f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Leave for Slow Sunday Flow
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kiln-studio-68924eca@studioweek
+DTSTAMP:20261123T215451Z
+DTSTART;TZID=America/New_York:20261207T190000
+DTEND;TZID=America/New_York:20261207T200000
+SUMMARY:Contemporary Flow — KLN
+LOCATION:Kiln Studio\, 98 9th St\, Brooklyn\, NY
+DESCRIPTION:Teacher: S. Nakamura\nBook: https://booking.example/demo-api/1/
+ 2026-12-07-d9e79c1b
+URL:https://booking.example/demo-api/1/2026-12-07-d9e79c1b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Leave for Contemporary Flow
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ferry-st-dance-5e13cb01@studioweek
+DTSTAMP:20261123T215451Z
+DTSTART;TZID=America/New_York:20261208T180000
+DTEND;TZID=America/New_York:20261208T191500
+SUMMARY:Ballet Technique III — FER
+LOCATION:Ferry St Dance\, 68 Ferry St\, Brooklyn\, NY
+DESCRIPTION:Teacher: L. Barnes\nBook: https://booking.example/demo-scrape/3
+ /2026-12-08-6cc57b1e
+URL:https://booking.example/demo-scrape/3/2026-12-08-6cc57b1e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Leave for Ballet Technique III
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:northline-movement-10ad693e@studioweek
+DTSTAMP:20261123T215451Z
+DTSTART;TZID=America/New_York:20261208T180000
+DTEND;TZID=America/New_York:20261208T190000
+SUMMARY:Hip Hop Grooves — NRT
+LOCATION:Northline Movement\, 214 Wyckoff Ave\, Brooklyn\, NY
+DESCRIPTION:Teacher: T. Whitfield\nBook: https://booking.example/demo-scrap
+ e/0/2026-12-08-8c894b99
+URL:https://booking.example/demo-scrape/0/2026-12-08-8c894b99
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Leave for Hip Hop Grooves
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:northline-movement-e29dd071@studioweek
+DTSTAMP:20261123T215451Z
+DTSTART;TZID=America/New_York:20261210T193000
+DTEND;TZID=America/New_York:20261210T203000
+SUMMARY:Hip Hop Choreo — NRT
+LOCATION:Northline Movement\, 214 Wyckoff Ave\, Brooklyn\, NY
+DESCRIPTION:Teacher: T. Whitfield\nBook: https://booking.example/demo-scrap
+ e/0/2026-12-10-7047d9ab
+URL:https://booking.example/demo-scrape/0/2026-12-10-7047d9ab
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Leave for Hip Hop Choreo
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:meridian-yoga-e0246017@studioweek
+DTSTAMP:20261123T215451Z
+DTSTART;TZID=America/New_York:20261213T100000
+DTEND;TZID=America/New_York:20261213T111500
+SUMMARY:Slow Sunday Flow — MRD
+LOCATION:Meridian Yoga\, 480 Amsterdam Ave\, New York\, NY
+DESCRIPTION:Teacher: R. Okonjo\nBook: https://booking.example/demo-api/4/20
+ 26-12-13-8f448631
+URL:https://booking.example/demo-api/4/2026-12-13-8f448631
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Leave for Slow Sunday Flow

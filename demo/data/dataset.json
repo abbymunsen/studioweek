@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-16T15:01:42.727-05:00",
+  "generatedAt": "2026-11-23T16:54:51.459-05:00",
   "window": {
-    "start": "2026-11-16",
-    "end": "2026-12-07"
+    "start": "2026-11-23",
+    "end": "2026-12-14"
   },
   "studios": [
     {
@@ -45,7 +45,7 @@
       ],
       "fetch": {
         "ok": true,
-        "fetchedAt": "2026-11-16T15:01:42.727-05:00",
+        "fetchedAt": "2026-11-23T16:54:51.459-05:00",
         "error": null
       }
     },
@@ -99,7 +99,7 @@
       ],
       "fetch": {
         "ok": true,
-        "fetchedAt": "2026-11-16T15:01:42.727-05:00",
+        "fetchedAt": "2026-11-23T16:54:51.459-05:00",
         "error": null
       }
     },
@@ -149,7 +149,7 @@
       ],
       "fetch": {
         "ok": true,
-        "fetchedAt": "2026-11-16T15:01:42.727-05:00",
+        "fetchedAt": "2026-11-23T16:54:51.459-05:00",
         "error": null
       }
     },
@@ -199,7 +199,7 @@
       ],
       "fetch": {
         "ok": true,
-        "fetchedAt": "2026-11-16T15:01:42.727-05:00",
+        "fetchedAt": "2026-11-23T16:54:51.459-05:00",
         "error": null
       }
     },
@@ -249,7 +249,7 @@
       ],
       "fetch": {
         "ok": true,
-        "fetchedAt": "2026-11-16T15:01:42.727-05:00",
+        "fetchedAt": "2026-11-23T16:54:51.459-05:00",
         "error": null
       }
     },
@@ -311,7 +311,7 @@
       ],
       "fetch": {
         "ok": true,
-        "fetchedAt": "2026-11-16T15:01:42.727-05:00",
+        "fetchedAt": "2026-11-23T16:54:51.459-05:00",
         "error": null
       }
     },
@@ -356,7 +356,7 @@
       ],
       "fetch": {
         "ok": true,
-        "fetchedAt": "2026-11-16T15:01:42.727-05:00",
+        "fetchedAt": "2026-11-23T16:54:51.459-05:00",
         "error": null
       }
     },
@@ -400,851 +400,12 @@
       ],
       "fetch": {
         "ok": true,
-        "fetchedAt": "2026-11-16T15:01:42.727-05:00",
+        "fetchedAt": "2026-11-23T16:54:51.459-05:00",
         "error": null
       }
     }
   ],
   "classes": [
-    {
-      "id": "meridian-yoga-f0cb3e33",
-      "key": "meridian-yoga|1|07:00|sunrise-vinyasa",
-      "studio": "meridian-yoga",
-      "name": "Sunrise Vinyasa",
-      "teacher": "R. Okonjo",
-      "start": "2026-11-16T07:00:00-05:00",
-      "end": "2026-11-16T08:00:00-05:00",
-      "level": "open",
-      "levelRaw": "ALL",
-      "bookingUrl": "https://booking.example/demo-api/4/2026-11-16-4e77e7b4",
-      "tags": [
-        "vinyasa",
-        "yoga"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "atlas-barre-046c205b",
-      "key": "atlas-barre|1|09:30|barre-foundations",
-      "studio": "atlas-barre",
-      "name": "Barre Foundations",
-      "teacher": "M. Delacroix",
-      "start": "2026-11-16T09:30:00-05:00",
-      "end": "2026-11-16T10:25:00-05:00",
-      "level": "beg",
-      "levelRaw": "BEG",
-      "bookingUrl": "https://booking.example/demo-api/2/2026-11-16-30049c84",
-      "tags": [
-        "barre",
-        "fitness"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "hollow-pilates-b07eff28",
-      "key": "hollow-pilates|1|12:10|express-mat-pilates",
-      "studio": "hollow-pilates",
-      "name": "Express Mat Pilates",
-      "teacher": "J. Aaltonen",
-      "start": "2026-11-16T12:10:00-05:00",
-      "end": "2026-11-16T12:55:00-05:00",
-      "level": "open",
-      "levelRaw": "ALL",
-      "bookingUrl": "https://booking.example/demo-api/7/2026-11-16-e9f89413",
-      "tags": [
-        "fitness",
-        "pilates"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "northline-movement-7fcbb19e",
-      "key": "northline-movement|1|18:00|house-fundamentals",
-      "studio": "northline-movement",
-      "name": "House Fundamentals",
-      "teacher": "D. Ferreira",
-      "start": "2026-11-16T18:00:00-05:00",
-      "end": "2026-11-16T19:00:00-05:00",
-      "level": "beg",
-      "levelRaw": "BEG",
-      "bookingUrl": "https://booking.example/demo-scrape/0/2026-11-16-fc95ee1c",
-      "tags": [
-        "dance",
-        "house"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "kiln-studio-f4c1f16e",
-      "key": "kiln-studio|1|19:00|contemporary-flow",
-      "studio": "kiln-studio",
-      "name": "Contemporary Flow",
-      "teacher": "S. Nakamura",
-      "start": "2026-11-16T19:00:00-05:00",
-      "end": "2026-11-16T20:00:00-05:00",
-      "level": "int",
-      "levelRaw": "INT",
-      "bookingUrl": "https://booking.example/demo-api/1/2026-11-16-ca5669ca",
-      "tags": [
-        "contemporary",
-        "dance",
-        "live-music"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "parquet-ballroom-0c31ce08",
-      "key": "parquet-ballroom|1|20:15|salsa-on2-basics",
-      "studio": "parquet-ballroom",
-      "name": "Salsa On2 Basics",
-      "teacher": "C. Reyes",
-      "start": "2026-11-16T20:15:00-05:00",
-      "end": "2026-11-16T21:15:00-05:00",
-      "level": "beg",
-      "levelRaw": "BEG",
-      "bookingUrl": "https://booking.example/demo-api/6/2026-11-16-9d3a8392",
-      "tags": [
-        "dance",
-        "partner",
-        "salsa"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "signal-strength-0888efcb",
-      "key": "signal-strength|2|06:45|strength-circuit",
-      "studio": "signal-strength",
-      "name": "Strength Circuit w/ Sam covering",
-      "teacher": "P. Nyström",
-      "start": "2026-11-17T06:45:00-05:00",
-      "end": "2026-11-17T07:30:00-05:00",
-      "level": "open",
-      "levelRaw": "ALL",
-      "bookingUrl": "https://booking.example/demo-scrape/5/2026-11-17-ec2842c4",
-      "tags": [
-        "fitness",
-        "strength"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "meridian-yoga-55dd0809",
-      "key": "meridian-yoga|2|08:00|slow-flow-and-breath",
-      "studio": "meridian-yoga",
-      "name": "Slow Flow & Breath",
-      "teacher": "R. Okonjo",
-      "start": "2026-11-17T08:00:00-05:00",
-      "end": "2026-11-17T09:00:00-05:00",
-      "level": "open",
-      "levelRaw": "ALL",
-      "bookingUrl": "https://booking.example/demo-api/4/2026-11-17-4ae2486c",
-      "tags": [
-        "vinyasa",
-        "yoga"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "hollow-pilates-d2b6172c",
-      "key": "hollow-pilates|2|10:00|reformer-basics",
-      "studio": "hollow-pilates",
-      "name": "Reformer Basics",
-      "teacher": "J. Aaltonen",
-      "start": "2026-11-17T10:00:00-05:00",
-      "end": "2026-11-17T11:00:00-05:00",
-      "level": "beg",
-      "levelRaw": "BEG",
-      "bookingUrl": "https://booking.example/demo-api/7/2026-11-17-f6e8fb5d",
-      "tags": [
-        "fitness",
-        "pilates"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "atlas-barre-c5939232",
-      "key": "atlas-barre|2|12:15|lunch-barre-express",
-      "studio": "atlas-barre",
-      "name": "Lunch Barre Express",
-      "teacher": "M. Delacroix",
-      "start": "2026-11-17T12:15:00-05:00",
-      "end": "2026-11-17T13:00:00-05:00",
-      "level": "open",
-      "levelRaw": "ALL",
-      "bookingUrl": "https://booking.example/demo-api/2/2026-11-17-93070bd",
-      "tags": [
-        "barre",
-        "fitness"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "ferry-st-dance-65e511bb",
-      "key": "ferry-st-dance|2|18:00|ballet-technique-iii",
-      "studio": "ferry-st-dance",
-      "name": "Ballet Technique III",
-      "teacher": "L. Barnes",
-      "start": "2026-11-17T18:00:00-05:00",
-      "end": "2026-11-17T19:15:00-05:00",
-      "level": "adv",
-      "levelRaw": "ADV",
-      "bookingUrl": "https://booking.example/demo-scrape/3/2026-11-17-6a5c5cb7",
-      "tags": [
-        "ballet",
-        "dance"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "northline-movement-7af56111",
-      "key": "northline-movement|2|18:00|hip-hop-grooves",
-      "studio": "northline-movement",
-      "name": "Hip Hop Grooves",
-      "teacher": "T. Whitfield",
-      "start": "2026-11-17T18:00:00-05:00",
-      "end": "2026-11-17T19:00:00-05:00",
-      "level": "int",
-      "levelRaw": "INT",
-      "bookingUrl": "https://booking.example/demo-scrape/0/2026-11-17-345950a2",
-      "tags": [
-        "dance",
-        "hip-hop"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "kiln-studio-cf29d8b4",
-      "key": "kiln-studio|2|18:15|heels-choreography",
-      "studio": "kiln-studio",
-      "name": "Heels Choreography",
-      "teacher": "V. Mbeki",
-      "start": "2026-11-17T18:15:00-05:00",
-      "end": "2026-11-17T19:15:00-05:00",
-      "level": "int",
-      "levelRaw": "INT",
-      "bookingUrl": "https://booking.example/demo-api/1/2026-11-17-bfe2f99e",
-      "tags": [
-        "dance",
-        "heels"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "signal-strength-a3d27f90",
-      "key": "signal-strength|2|18:30|conditioning-for-dancers",
-      "studio": "signal-strength",
-      "name": "Conditioning for Dancers",
-      "teacher": "P. Nyström",
-      "start": "2026-11-17T18:30:00-05:00",
-      "end": "2026-11-17T19:15:00-05:00",
-      "level": "open",
-      "levelRaw": "ALL",
-      "bookingUrl": "https://booking.example/demo-scrape/5/2026-11-17-a2694a3a",
-      "tags": [
-        "conditioning",
-        "fitness"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "ferry-st-dance-88a7c4fc",
-      "key": "ferry-st-dance|2|19:00|jazz-repertoire",
-      "studio": "ferry-st-dance",
-      "name": "Jazz Repertoire",
-      "teacher": "A. Kowalczyk",
-      "start": "2026-11-17T19:00:00-05:00",
-      "end": "2026-11-17T20:00:00-05:00",
-      "level": "adv",
-      "levelRaw": "INT/ADV",
-      "bookingUrl": "https://booking.example/demo-scrape/3/2026-11-17-35f766d8",
-      "tags": [
-        "dance",
-        "jazz"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "parquet-ballroom-10f52e0f",
-      "key": "parquet-ballroom|2|19:15|tango-salon",
-      "studio": "parquet-ballroom",
-      "name": "Tango Salon",
-      "teacher": "C. Reyes",
-      "start": "2026-11-17T19:15:00-05:00",
-      "end": "2026-11-17T20:15:00-05:00",
-      "level": "beg",
-      "levelRaw": "BEG",
-      "bookingUrl": "https://booking.example/demo-api/6/2026-11-17-192cb839",
-      "tags": [
-        "dance",
-        "partner",
-        "tango"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "kiln-studio-73a42d2a",
-      "key": "kiln-studio|2|19:30|contemporary-partnering",
-      "studio": "kiln-studio",
-      "name": "Contemporary Partnering",
-      "teacher": "S. Nakamura",
-      "start": "2026-11-17T19:30:00-05:00",
-      "end": "2026-11-17T20:30:00-05:00",
-      "level": "adv",
-      "levelRaw": "ADV",
-      "bookingUrl": "https://booking.example/demo-api/1/2026-11-17-4bcc7e43",
-      "tags": [
-        "contemporary",
-        "dance"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "meridian-yoga-9501d10c",
-      "key": "meridian-yoga|2|20:30|late-restorative",
-      "studio": "meridian-yoga",
-      "name": "Late Restorative",
-      "teacher": "H. Lindqvist",
-      "start": "2026-11-17T20:30:00-05:00",
-      "end": "2026-11-17T21:30:00-05:00",
-      "level": "open",
-      "levelRaw": "ALL",
-      "bookingUrl": "https://booking.example/demo-api/4/2026-11-17-ff9165a1",
-      "tags": [
-        "gentle",
-        "yoga"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "hollow-pilates-34af02a2",
-      "key": "hollow-pilates|3|07:15|mat-pilates",
-      "studio": "hollow-pilates",
-      "name": "Mat Pilates",
-      "teacher": "J. Aaltonen",
-      "start": "2026-11-18T07:15:00-05:00",
-      "end": "2026-11-18T08:00:00-05:00",
-      "level": "open",
-      "levelRaw": "ALL",
-      "bookingUrl": "https://booking.example/demo-api/7/2026-11-18-4e2153c9",
-      "tags": [
-        "fitness",
-        "pilates"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "atlas-barre-23422745",
-      "key": "atlas-barre|3|09:00|barre-intermediate",
-      "studio": "atlas-barre",
-      "name": "Barre Intermediate",
-      "teacher": "M. Delacroix",
-      "start": "2026-11-18T09:00:00-05:00",
-      "end": "2026-11-18T10:00:00-05:00",
-      "level": "int",
-      "levelRaw": "INT",
-      "bookingUrl": "https://booking.example/demo-api/2/2026-11-18-ada06359",
-      "tags": [
-        "barre",
-        "fitness"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "signal-strength-4adae4fa",
-      "key": "signal-strength|3|12:00|power-half-hour",
-      "studio": "signal-strength",
-      "name": "Power Half Hour",
-      "teacher": "P. Nyström",
-      "start": "2026-11-18T12:00:00-05:00",
-      "end": "2026-11-18T12:45:00-05:00",
-      "level": "open",
-      "levelRaw": "ALL",
-      "bookingUrl": "https://booking.example/demo-scrape/5/2026-11-18-37f4abad",
-      "tags": [
-        "fitness"
-      ],
-      "untaggedName": true
-    },
-    {
-      "id": "northline-movement-55a40e3f",
-      "key": "northline-movement|3|13:00|tap-fundamentals",
-      "studio": "northline-movement",
-      "name": "Tap Fundamentals",
-      "teacher": "G. Osei",
-      "start": "2026-11-18T13:00:00-05:00",
-      "end": "2026-11-18T14:00:00-05:00",
-      "level": "beg",
-      "levelRaw": "BEG",
-      "bookingUrl": "https://booking.example/demo-scrape/0/2026-11-18-788022e5",
-      "tags": [
-        "dance",
-        "tap"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "northline-movement-1e436c28",
-      "key": "northline-movement|3|17:45|house-intermediate",
-      "studio": "northline-movement",
-      "name": "House Intermediate",
-      "teacher": "D. Ferreira",
-      "start": "2026-11-18T17:45:00-05:00",
-      "end": "2026-11-18T18:45:00-05:00",
-      "level": "int",
-      "levelRaw": "INT",
-      "bookingUrl": "https://booking.example/demo-scrape/0/2026-11-18-209f60b3",
-      "tags": [
-        "dance",
-        "house"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "ferry-st-dance-a7545214",
-      "key": "ferry-st-dance|3|18:30|ballet-technique-ii",
-      "studio": "ferry-st-dance",
-      "name": "Ballet Technique II",
-      "teacher": "L. Barnes",
-      "start": "2026-11-18T18:30:00-05:00",
-      "end": "2026-11-18T19:45:00-05:00",
-      "level": "int",
-      "levelRaw": "INT",
-      "bookingUrl": "https://booking.example/demo-scrape/3/2026-11-18-ec21a403",
-      "tags": [
-        "ballet",
-        "dance"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "meridian-yoga-aa33b4e6",
-      "key": "meridian-yoga|3|19:00|vinyasa-strong",
-      "studio": "meridian-yoga",
-      "name": "Vinyasa Strong",
-      "teacher": "H. Lindqvist",
-      "start": "2026-11-18T19:00:00-05:00",
-      "end": "2026-11-18T20:00:00-05:00",
-      "level": "int",
-      "levelRaw": "INT",
-      "bookingUrl": "https://booking.example/demo-api/4/2026-11-18-636baf60",
-      "tags": [
-        "vinyasa",
-        "yoga"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "parquet-ballroom-6c24ccdf",
-      "key": "parquet-ballroom|3|20:00|salsa-partnerwork",
-      "studio": "parquet-ballroom",
-      "name": "Salsa Partnerwork",
-      "teacher": "C. Reyes",
-      "start": "2026-11-18T20:00:00-05:00",
-      "end": "2026-11-18T21:00:00-05:00",
-      "level": "int",
-      "levelRaw": "INT",
-      "bookingUrl": "https://booking.example/demo-api/6/2026-11-18-1059bdab",
-      "tags": [
-        "dance",
-        "partner",
-        "salsa"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "signal-strength-31346a8d",
-      "key": "signal-strength|4|06:45|strength-circuit",
-      "studio": "signal-strength",
-      "name": "Strength Circuit",
-      "teacher": "P. Nyström",
-      "start": "2026-11-19T06:45:00-05:00",
-      "end": "2026-11-19T07:30:00-05:00",
-      "level": "open",
-      "levelRaw": "ALL",
-      "bookingUrl": "https://booking.example/demo-scrape/5/2026-11-19-d400098e",
-      "tags": [
-        "fitness",
-        "strength"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "hollow-pilates-473593b3",
-      "key": "hollow-pilates|4|09:30|reformer-flow",
-      "studio": "hollow-pilates",
-      "name": "Reformer Flow",
-      "teacher": "K. Duarte",
-      "start": "2026-11-19T09:30:00-05:00",
-      "end": "2026-11-19T10:30:00-05:00",
-      "level": "int",
-      "levelRaw": "INT",
-      "bookingUrl": "https://booking.example/demo-api/7/2026-11-19-97bf08fc",
-      "tags": [
-        "fitness",
-        "pilates"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "atlas-barre-f1f05903",
-      "key": "atlas-barre|4|12:10|express-barre",
-      "studio": "atlas-barre",
-      "name": "Express Barre",
-      "teacher": "M. Delacroix",
-      "start": "2026-11-19T12:10:00-05:00",
-      "end": "2026-11-19T12:55:00-05:00",
-      "level": "open",
-      "levelRaw": "ALL",
-      "bookingUrl": "https://booking.example/demo-api/2/2026-11-19-3b25fc3b",
-      "tags": [
-        "barre",
-        "fitness"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "ferry-st-dance-34f79909",
-      "key": "ferry-st-dance|4|17:30|jazz-technique",
-      "studio": "ferry-st-dance",
-      "name": "Jazz Technique",
-      "teacher": "A. Kowalczyk",
-      "start": "2026-11-19T17:30:00-05:00",
-      "end": "2026-11-19T18:30:00-05:00",
-      "level": "beg",
-      "levelRaw": "BEG",
-      "bookingUrl": "https://booking.example/demo-scrape/3/2026-11-19-8b6652a9",
-      "tags": [
-        "dance",
-        "jazz"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "kiln-studio-b673144c",
-      "key": "kiln-studio|4|18:00|contemporary-flow",
-      "studio": "kiln-studio",
-      "name": "Contemporary Flow",
-      "teacher": "S. Nakamura",
-      "start": "2026-11-19T18:00:00-05:00",
-      "end": "2026-11-19T19:00:00-05:00",
-      "level": "int",
-      "levelRaw": "INT",
-      "bookingUrl": "https://booking.example/demo-api/1/2026-11-19-5db0ed93",
-      "tags": [
-        "contemporary",
-        "dance"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "kiln-studio-98bdae3d",
-      "key": "kiln-studio|4|18:45|heels-technique",
-      "studio": "kiln-studio",
-      "name": "Heels Technique",
-      "teacher": "V. Mbeki",
-      "start": "2026-11-19T18:45:00-05:00",
-      "end": "2026-11-19T19:45:00-05:00",
-      "level": "beg",
-      "levelRaw": "BEG",
-      "bookingUrl": "https://booking.example/demo-api/1/2026-11-19-de96e0c3",
-      "tags": [
-        "dance",
-        "heels"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "northline-movement-edd41884",
-      "key": "northline-movement|4|19:30|hip-hop-choreo",
-      "studio": "northline-movement",
-      "name": "Hip Hop Choreo",
-      "teacher": "T. Whitfield",
-      "start": "2026-11-19T19:30:00-05:00",
-      "end": "2026-11-19T20:30:00-05:00",
-      "level": "adv",
-      "levelRaw": "INT/ADV",
-      "bookingUrl": "https://booking.example/demo-scrape/0/2026-11-19-f0b49bef",
-      "tags": [
-        "dance",
-        "hip-hop"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "meridian-yoga-99910865",
-      "key": "meridian-yoga|4|20:30|yin-and-recovery",
-      "studio": "meridian-yoga",
-      "name": "Yin & Recovery",
-      "teacher": "R. Okonjo",
-      "start": "2026-11-19T20:30:00-05:00",
-      "end": "2026-11-19T21:15:00-05:00",
-      "level": "open",
-      "levelRaw": "ALL",
-      "bookingUrl": "https://booking.example/demo-api/4/2026-11-19-57a6a31a",
-      "tags": [
-        "gentle",
-        "yoga"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "meridian-yoga-9b1aff9f",
-      "key": "meridian-yoga|5|07:00|sunrise-vinyasa",
-      "studio": "meridian-yoga",
-      "name": "Sunrise Vinyasa",
-      "teacher": "R. Okonjo",
-      "start": "2026-11-20T07:00:00-05:00",
-      "end": "2026-11-20T08:00:00-05:00",
-      "level": "open",
-      "levelRaw": "ALL",
-      "bookingUrl": "https://booking.example/demo-api/4/2026-11-20-1527b6f9",
-      "tags": [
-        "vinyasa",
-        "yoga"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "hollow-pilates-a2abfeda",
-      "key": "hollow-pilates|5|08:30|mat-pilates",
-      "studio": "hollow-pilates",
-      "name": "Mat Pilates",
-      "teacher": "K. Duarte",
-      "start": "2026-11-20T08:30:00-05:00",
-      "end": "2026-11-20T09:15:00-05:00",
-      "level": "open",
-      "levelRaw": "ALL",
-      "bookingUrl": "https://booking.example/demo-api/7/2026-11-20-866e9c2a",
-      "tags": [
-        "fitness",
-        "pilates"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "signal-strength-493ae884",
-      "key": "signal-strength|5|12:15|lunch-conditioning",
-      "studio": "signal-strength",
-      "name": "Lunch Conditioning",
-      "teacher": "P. Nyström",
-      "start": "2026-11-20T12:15:00-05:00",
-      "end": "2026-11-20T13:00:00-05:00",
-      "level": "open",
-      "levelRaw": "ALL",
-      "bookingUrl": "https://booking.example/demo-scrape/5/2026-11-20-a5ad7a57",
-      "tags": [
-        "conditioning",
-        "fitness"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "northline-movement-d4b34a2e",
-      "key": "northline-movement|5|17:30|friday-house-session",
-      "studio": "northline-movement",
-      "name": "Friday House Session",
-      "teacher": "D. Ferreira",
-      "start": "2026-11-20T17:30:00-05:00",
-      "end": "2026-11-20T18:30:00-05:00",
-      "level": "open",
-      "levelRaw": "ALL",
-      "bookingUrl": "https://booking.example/demo-scrape/0/2026-11-20-2aa11c",
-      "tags": [
-        "dance",
-        "house"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "ferry-st-dance-505d9bc3",
-      "key": "ferry-st-dance|5|18:00|ballet-technique-ii",
-      "studio": "ferry-st-dance",
-      "name": "Ballet Technique II",
-      "teacher": "L. Barnes",
-      "start": "2026-11-20T18:00:00-05:00",
-      "end": "2026-11-20T19:15:00-05:00",
-      "level": "int",
-      "levelRaw": "INT",
-      "bookingUrl": "https://booking.example/demo-scrape/3/2026-11-20-87b69260",
-      "tags": [
-        "ballet",
-        "dance"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "parquet-ballroom-b512280a",
-      "key": "parquet-ballroom|5|19:00|tango-practica",
-      "studio": "parquet-ballroom",
-      "name": "Tango Practica",
-      "teacher": "C. Reyes",
-      "start": "2026-11-20T19:00:00-05:00",
-      "end": "2026-11-20T20:00:00-05:00",
-      "level": "open",
-      "levelRaw": "ALL",
-      "bookingUrl": "https://booking.example/demo-api/6/2026-11-20-b729181b",
-      "tags": [
-        "beginner-friendly",
-        "dance",
-        "partner",
-        "tango"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "kiln-studio-4f0697f1",
-      "key": "kiln-studio|5|19:30|heels-performance",
-      "studio": "kiln-studio",
-      "name": "Heels Performance",
-      "teacher": "V. Mbeki",
-      "start": "2026-11-20T19:30:00-05:00",
-      "end": "2026-11-20T20:30:00-05:00",
-      "level": "adv",
-      "levelRaw": "ADV",
-      "bookingUrl": "https://booking.example/demo-api/1/2026-11-20-fb405a5f",
-      "tags": [
-        "dance",
-        "heels"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "meridian-yoga-a1d4934c",
-      "key": "meridian-yoga|6|08:30|weekend-vinyasa",
-      "studio": "meridian-yoga",
-      "name": "Weekend Vinyasa w/ Sam covering",
-      "teacher": "H. Lindqvist",
-      "start": "2026-11-21T08:30:00-05:00",
-      "end": "2026-11-21T09:30:00-05:00",
-      "level": "open",
-      "levelRaw": "ALL",
-      "bookingUrl": "https://booking.example/demo-api/4/2026-11-21-1250d84",
-      "tags": [
-        "vinyasa",
-        "yoga"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "atlas-barre-757c94fa",
-      "key": "atlas-barre|6|10:30|barre-burn",
-      "studio": "atlas-barre",
-      "name": "Barre Burn",
-      "teacher": "M. Delacroix",
-      "start": "2026-11-21T10:30:00-05:00",
-      "end": "2026-11-21T11:30:00-05:00",
-      "level": "int",
-      "levelRaw": "INT",
-      "bookingUrl": "https://booking.example/demo-api/2/2026-11-21-468b7911",
-      "tags": [
-        "barre",
-        "fitness"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "kiln-studio-d375b213",
-      "key": "kiln-studio|6|12:00|contemporary-lab",
-      "studio": "kiln-studio",
-      "name": "Contemporary Lab",
-      "teacher": "S. Nakamura",
-      "start": "2026-11-21T12:00:00-05:00",
-      "end": "2026-11-21T13:15:00-05:00",
-      "level": "adv",
-      "levelRaw": "INT/ADV",
-      "bookingUrl": "https://booking.example/demo-api/1/2026-11-21-2e3eb2cd",
-      "tags": [
-        "contemporary",
-        "dance"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "northline-movement-1336ac5a",
-      "key": "northline-movement|6|14:00|tap-intermediate",
-      "studio": "northline-movement",
-      "name": "Tap Intermediate",
-      "teacher": "G. Osei",
-      "start": "2026-11-21T14:00:00-05:00",
-      "end": "2026-11-21T15:00:00-05:00",
-      "level": "int",
-      "levelRaw": "INT",
-      "bookingUrl": "https://booking.example/demo-scrape/0/2026-11-21-db7dc3fc",
-      "tags": [
-        "dance",
-        "tap"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "parquet-ballroom-23564282",
-      "key": "parquet-ballroom|6|16:00|salsa-social-prep",
-      "studio": "parquet-ballroom",
-      "name": "Salsa Social Prep",
-      "teacher": "C. Reyes",
-      "start": "2026-11-21T16:00:00-05:00",
-      "end": "2026-11-21T17:30:00-05:00",
-      "level": "open",
-      "levelRaw": "ALL",
-      "bookingUrl": "https://booking.example/demo-api/6/2026-11-21-91e42176",
-      "tags": [
-        "dance",
-        "partner",
-        "salsa"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "northline-movement-ec60416d",
-      "key": "northline-movement|6|20:00|open-jam-session",
-      "studio": "northline-movement",
-      "name": "Open Jam Session",
-      "teacher": null,
-      "start": "2026-11-21T20:00:00-05:00",
-      "end": "2026-11-21T22:00:00-05:00",
-      "level": "open",
-      "levelRaw": "ALL",
-      "bookingUrl": "https://booking.example/demo-scrape/0/2026-11-21-7e6ea4c2",
-      "tags": [
-        "dance",
-        "fringe"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "meridian-yoga-4486fb31",
-      "key": "meridian-yoga|7|10:00|slow-sunday-flow",
-      "studio": "meridian-yoga",
-      "name": "Slow Sunday Flow",
-      "teacher": "R. Okonjo",
-      "start": "2026-11-22T10:00:00-05:00",
-      "end": "2026-11-22T11:15:00-05:00",
-      "level": "open",
-      "levelRaw": "ALL",
-      "bookingUrl": "https://booking.example/demo-api/4/2026-11-22-6f0e8bc0",
-      "tags": [
-        "vinyasa",
-        "yoga"
-      ],
-      "untaggedName": false
-    },
-    {
-      "id": "hollow-pilates-f2d5bf0a",
-      "key": "hollow-pilates|7|16:30|reformer-reset",
-      "studio": "hollow-pilates",
-      "name": "Reformer Reset",
-      "teacher": "K. Duarte",
-      "start": "2026-11-22T16:30:00-05:00",
-      "end": "2026-11-22T17:30:00-05:00",
-      "level": "beg",
-      "levelRaw": "BEG",
-      "bookingUrl": "https://booking.example/demo-api/7/2026-11-22-e948f133",
-      "tags": [
-        "fitness",
-        "pilates"
-      ],
-      "untaggedName": false
-    },
     {
       "id": "meridian-yoga-2c544f74",
       "key": "meridian-yoga|1|07:00|sunrise-vinyasa",
@@ -2935,6 +2096,862 @@
       "level": "beg",
       "levelRaw": "BEG",
       "bookingUrl": "https://booking.example/demo-api/7/2026-12-06-5b94a790",
+      "tags": [
+        "fitness",
+        "pilates"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "meridian-yoga-164cc70d",
+      "key": "meridian-yoga|1|07:00|sunrise-vinyasa",
+      "studio": "meridian-yoga",
+      "name": "Sunrise Vinyasa",
+      "teacher": "R. Okonjo",
+      "start": "2026-12-07T07:00:00-05:00",
+      "end": "2026-12-07T08:00:00-05:00",
+      "level": "open",
+      "levelRaw": "ALL",
+      "bookingUrl": "https://booking.example/demo-api/4/2026-12-07-61e23c55",
+      "tags": [
+        "vinyasa",
+        "yoga"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "atlas-barre-9e744edf",
+      "key": "atlas-barre|1|09:30|barre-foundations",
+      "studio": "atlas-barre",
+      "name": "Barre Foundations",
+      "teacher": "M. Delacroix",
+      "start": "2026-12-07T09:30:00-05:00",
+      "end": "2026-12-07T10:25:00-05:00",
+      "level": "beg",
+      "levelRaw": "BEG",
+      "bookingUrl": "https://booking.example/demo-api/2/2026-12-07-553717d1",
+      "tags": [
+        "barre",
+        "fitness"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "hollow-pilates-7be6f91b",
+      "key": "hollow-pilates|1|12:10|express-mat-pilates",
+      "studio": "hollow-pilates",
+      "name": "Express Mat Pilates",
+      "teacher": "J. Aaltonen",
+      "start": "2026-12-07T12:10:00-05:00",
+      "end": "2026-12-07T12:55:00-05:00",
+      "level": "open",
+      "levelRaw": "ALL",
+      "bookingUrl": "https://booking.example/demo-api/7/2026-12-07-6c74f7ba",
+      "tags": [
+        "fitness",
+        "pilates"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "ferry-st-dance-3c62a962",
+      "key": "ferry-st-dance|1|17:30|ballet-technique-i",
+      "studio": "ferry-st-dance",
+      "name": "Ballet Technique I",
+      "teacher": "L. Barnes",
+      "start": "2026-12-07T17:30:00-05:00",
+      "end": "2026-12-07T18:45:00-05:00",
+      "level": "beg",
+      "levelRaw": "BEG",
+      "bookingUrl": "https://booking.example/demo-scrape/3/2026-12-07-488b8dd3",
+      "tags": [
+        "ballet",
+        "dance"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "northline-movement-12dd73f4",
+      "key": "northline-movement|1|18:00|house-fundamentals",
+      "studio": "northline-movement",
+      "name": "House Fundamentals",
+      "teacher": "D. Ferreira",
+      "start": "2026-12-07T18:00:00-05:00",
+      "end": "2026-12-07T19:00:00-05:00",
+      "level": "beg",
+      "levelRaw": "BEG",
+      "bookingUrl": "https://booking.example/demo-scrape/0/2026-12-07-7c93ba33",
+      "tags": [
+        "dance",
+        "house"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "kiln-studio-68924eca",
+      "key": "kiln-studio|1|19:00|contemporary-flow",
+      "studio": "kiln-studio",
+      "name": "Contemporary Flow",
+      "teacher": "S. Nakamura",
+      "start": "2026-12-07T19:00:00-05:00",
+      "end": "2026-12-07T20:00:00-05:00",
+      "level": "int",
+      "levelRaw": "INT",
+      "bookingUrl": "https://booking.example/demo-api/1/2026-12-07-d9e79c1b",
+      "tags": [
+        "contemporary",
+        "dance",
+        "live-music"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "parquet-ballroom-149c72e2",
+      "key": "parquet-ballroom|1|20:15|salsa-on2-basics",
+      "studio": "parquet-ballroom",
+      "name": "Salsa On2 Basics (sub: Noa)",
+      "teacher": "C. Reyes",
+      "start": "2026-12-07T20:15:00-05:00",
+      "end": "2026-12-07T21:15:00-05:00",
+      "level": "beg",
+      "levelRaw": "BEG",
+      "bookingUrl": "https://booking.example/demo-api/6/2026-12-07-8bd6ad5d",
+      "tags": [
+        "dance",
+        "partner",
+        "salsa"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "signal-strength-783eb4f1",
+      "key": "signal-strength|2|06:45|strength-circuit",
+      "studio": "signal-strength",
+      "name": "Strength Circuit",
+      "teacher": "P. Nyström",
+      "start": "2026-12-08T06:45:00-05:00",
+      "end": "2026-12-08T07:30:00-05:00",
+      "level": "open",
+      "levelRaw": "ALL",
+      "bookingUrl": "https://booking.example/demo-scrape/5/2026-12-08-5e12af5d",
+      "tags": [
+        "fitness",
+        "strength"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "meridian-yoga-44204548",
+      "key": "meridian-yoga|2|08:00|slow-flow-and-breath",
+      "studio": "meridian-yoga",
+      "name": "Slow Flow & Breath",
+      "teacher": "R. Okonjo",
+      "start": "2026-12-08T08:00:00-05:00",
+      "end": "2026-12-08T09:00:00-05:00",
+      "level": "open",
+      "levelRaw": "ALL",
+      "bookingUrl": "https://booking.example/demo-api/4/2026-12-08-adf569f9",
+      "tags": [
+        "vinyasa",
+        "yoga"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "hollow-pilates-ee85c84d",
+      "key": "hollow-pilates|2|10:00|reformer-basics",
+      "studio": "hollow-pilates",
+      "name": "Reformer Basics",
+      "teacher": "J. Aaltonen",
+      "start": "2026-12-08T10:00:00-05:00",
+      "end": "2026-12-08T11:00:00-05:00",
+      "level": "beg",
+      "levelRaw": "BEG",
+      "bookingUrl": "https://booking.example/demo-api/7/2026-12-08-ded322",
+      "tags": [
+        "fitness",
+        "pilates"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "atlas-barre-a37f7f7f",
+      "key": "atlas-barre|2|12:15|lunch-barre-express",
+      "studio": "atlas-barre",
+      "name": "Lunch Barre Express",
+      "teacher": "M. Delacroix",
+      "start": "2026-12-08T12:15:00-05:00",
+      "end": "2026-12-08T13:00:00-05:00",
+      "level": "open",
+      "levelRaw": "ALL",
+      "bookingUrl": "https://booking.example/demo-api/2/2026-12-08-231b4ea2",
+      "tags": [
+        "barre",
+        "fitness"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "ferry-st-dance-5e13cb01",
+      "key": "ferry-st-dance|2|18:00|ballet-technique-iii",
+      "studio": "ferry-st-dance",
+      "name": "Ballet Technique III",
+      "teacher": "L. Barnes",
+      "start": "2026-12-08T18:00:00-05:00",
+      "end": "2026-12-08T19:15:00-05:00",
+      "level": "adv",
+      "levelRaw": "ADV",
+      "bookingUrl": "https://booking.example/demo-scrape/3/2026-12-08-6cc57b1e",
+      "tags": [
+        "ballet",
+        "dance"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "northline-movement-10ad693e",
+      "key": "northline-movement|2|18:00|hip-hop-grooves",
+      "studio": "northline-movement",
+      "name": "Hip Hop Grooves",
+      "teacher": "T. Whitfield",
+      "start": "2026-12-08T18:00:00-05:00",
+      "end": "2026-12-08T19:00:00-05:00",
+      "level": "int",
+      "levelRaw": "INT",
+      "bookingUrl": "https://booking.example/demo-scrape/0/2026-12-08-8c894b99",
+      "tags": [
+        "dance",
+        "hip-hop"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "kiln-studio-72e6c95a",
+      "key": "kiln-studio|2|18:15|heels-choreography",
+      "studio": "kiln-studio",
+      "name": "Heels Choreography",
+      "teacher": "V. Mbeki",
+      "start": "2026-12-08T18:15:00-05:00",
+      "end": "2026-12-08T19:15:00-05:00",
+      "level": "int",
+      "levelRaw": "INT",
+      "bookingUrl": "https://booking.example/demo-api/1/2026-12-08-4faeb8b3",
+      "tags": [
+        "dance",
+        "heels"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "signal-strength-905a3053",
+      "key": "signal-strength|2|18:30|conditioning-for-dancers",
+      "studio": "signal-strength",
+      "name": "Conditioning for Dancers (sub: Kit)",
+      "teacher": "P. Nyström",
+      "start": "2026-12-08T18:30:00-05:00",
+      "end": "2026-12-08T19:15:00-05:00",
+      "level": "open",
+      "levelRaw": "ALL",
+      "bookingUrl": "https://booking.example/demo-scrape/5/2026-12-08-9f733dcb",
+      "tags": [
+        "conditioning",
+        "fitness"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "ferry-st-dance-9e8c2245",
+      "key": "ferry-st-dance|2|19:00|jazz-repertoire",
+      "studio": "ferry-st-dance",
+      "name": "Jazz Repertoire",
+      "teacher": "A. Kowalczyk",
+      "start": "2026-12-08T19:00:00-05:00",
+      "end": "2026-12-08T20:00:00-05:00",
+      "level": "adv",
+      "levelRaw": "INT/ADV",
+      "bookingUrl": "https://booking.example/demo-scrape/3/2026-12-08-4af3c9bf",
+      "tags": [
+        "dance",
+        "jazz"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "parquet-ballroom-641ef9c4",
+      "key": "parquet-ballroom|2|19:15|tango-salon",
+      "studio": "parquet-ballroom",
+      "name": "Tango Salon",
+      "teacher": "C. Reyes",
+      "start": "2026-12-08T19:15:00-05:00",
+      "end": "2026-12-08T20:15:00-05:00",
+      "level": "beg",
+      "levelRaw": "BEG",
+      "bookingUrl": "https://booking.example/demo-api/6/2026-12-08-f3d13126",
+      "tags": [
+        "dance",
+        "partner",
+        "tango"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "kiln-studio-8ef1d687",
+      "key": "kiln-studio|2|19:30|contemporary-partnering",
+      "studio": "kiln-studio",
+      "name": "Contemporary Partnering",
+      "teacher": "S. Nakamura",
+      "start": "2026-12-08T19:30:00-05:00",
+      "end": "2026-12-08T20:30:00-05:00",
+      "level": "adv",
+      "levelRaw": "ADV",
+      "bookingUrl": "https://booking.example/demo-api/1/2026-12-08-87552fcc",
+      "tags": [
+        "contemporary",
+        "dance"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "meridian-yoga-f735fabc",
+      "key": "meridian-yoga|2|20:30|late-restorative",
+      "studio": "meridian-yoga",
+      "name": "Late Restorative",
+      "teacher": "H. Lindqvist",
+      "start": "2026-12-08T20:30:00-05:00",
+      "end": "2026-12-08T21:30:00-05:00",
+      "level": "open",
+      "levelRaw": "ALL",
+      "bookingUrl": "https://booking.example/demo-api/4/2026-12-08-d4076640",
+      "tags": [
+        "gentle",
+        "yoga"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "atlas-barre-f9dd821e",
+      "key": "atlas-barre|3|09:00|barre-intermediate",
+      "studio": "atlas-barre",
+      "name": "Barre Intermediate",
+      "teacher": "M. Delacroix",
+      "start": "2026-12-09T09:00:00-05:00",
+      "end": "2026-12-09T10:00:00-05:00",
+      "level": "int",
+      "levelRaw": "INT",
+      "bookingUrl": "https://booking.example/demo-api/2/2026-12-09-2a67715a",
+      "tags": [
+        "barre",
+        "fitness"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "signal-strength-ab91bb8a",
+      "key": "signal-strength|3|12:00|power-half-hour",
+      "studio": "signal-strength",
+      "name": "Power Half Hour w/ Sam covering",
+      "teacher": "P. Nyström",
+      "start": "2026-12-09T12:00:00-05:00",
+      "end": "2026-12-09T12:45:00-05:00",
+      "level": "open",
+      "levelRaw": "ALL",
+      "bookingUrl": "https://booking.example/demo-scrape/5/2026-12-09-80eac6f8",
+      "tags": [
+        "fitness"
+      ],
+      "untaggedName": true
+    },
+    {
+      "id": "northline-movement-8b19a03c",
+      "key": "northline-movement|3|13:00|tap-fundamentals",
+      "studio": "northline-movement",
+      "name": "Tap Fundamentals",
+      "teacher": "G. Osei",
+      "start": "2026-12-09T13:00:00-05:00",
+      "end": "2026-12-09T14:00:00-05:00",
+      "level": "beg",
+      "levelRaw": "BEG",
+      "bookingUrl": "https://booking.example/demo-scrape/0/2026-12-09-6fa593ca",
+      "tags": [
+        "dance",
+        "tap"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "northline-movement-da8e1f47",
+      "key": "northline-movement|3|17:45|house-intermediate",
+      "studio": "northline-movement",
+      "name": "House Intermediate",
+      "teacher": "D. Ferreira",
+      "start": "2026-12-09T17:45:00-05:00",
+      "end": "2026-12-09T18:45:00-05:00",
+      "level": "int",
+      "levelRaw": "INT",
+      "bookingUrl": "https://booking.example/demo-scrape/0/2026-12-09-ff219028",
+      "tags": [
+        "dance",
+        "house"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "ferry-st-dance-b2ec0922",
+      "key": "ferry-st-dance|3|18:30|ballet-technique-ii",
+      "studio": "ferry-st-dance",
+      "name": "Ballet Technique II",
+      "teacher": "L. Barnes",
+      "start": "2026-12-09T18:30:00-05:00",
+      "end": "2026-12-09T19:45:00-05:00",
+      "level": "int",
+      "levelRaw": "INT",
+      "bookingUrl": "https://booking.example/demo-scrape/3/2026-12-09-ab6e3fda",
+      "tags": [
+        "ballet",
+        "dance"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "meridian-yoga-80dcd914",
+      "key": "meridian-yoga|3|19:00|vinyasa-strong",
+      "studio": "meridian-yoga",
+      "name": "Vinyasa Strong",
+      "teacher": "H. Lindqvist",
+      "start": "2026-12-09T19:00:00-05:00",
+      "end": "2026-12-09T20:00:00-05:00",
+      "level": "int",
+      "levelRaw": "INT",
+      "bookingUrl": "https://booking.example/demo-api/4/2026-12-09-91c6d7bb",
+      "tags": [
+        "vinyasa",
+        "yoga"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "parquet-ballroom-91f51b67",
+      "key": "parquet-ballroom|3|20:00|salsa-partnerwork",
+      "studio": "parquet-ballroom",
+      "name": "Salsa Partnerwork",
+      "teacher": "C. Reyes",
+      "start": "2026-12-09T20:00:00-05:00",
+      "end": "2026-12-09T21:00:00-05:00",
+      "level": "int",
+      "levelRaw": "INT",
+      "bookingUrl": "https://booking.example/demo-api/6/2026-12-09-20ec0416",
+      "tags": [
+        "dance",
+        "partner",
+        "salsa"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "signal-strength-f3e31141",
+      "key": "signal-strength|4|06:45|strength-circuit",
+      "studio": "signal-strength",
+      "name": "Strength Circuit",
+      "teacher": "P. Nyström",
+      "start": "2026-12-10T06:45:00-05:00",
+      "end": "2026-12-10T07:30:00-05:00",
+      "level": "open",
+      "levelRaw": "ALL",
+      "bookingUrl": "https://booking.example/demo-scrape/5/2026-12-10-5e5b129a",
+      "tags": [
+        "fitness",
+        "strength"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "hollow-pilates-b4cb9dcf",
+      "key": "hollow-pilates|4|09:30|reformer-flow",
+      "studio": "hollow-pilates",
+      "name": "Reformer Flow",
+      "teacher": "K. Duarte",
+      "start": "2026-12-10T09:30:00-05:00",
+      "end": "2026-12-10T10:30:00-05:00",
+      "level": "int",
+      "levelRaw": "INT",
+      "bookingUrl": "https://booking.example/demo-api/7/2026-12-10-25db9180",
+      "tags": [
+        "fitness",
+        "pilates"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "atlas-barre-8616cd75",
+      "key": "atlas-barre|4|12:10|express-barre",
+      "studio": "atlas-barre",
+      "name": "Express Barre",
+      "teacher": "M. Delacroix",
+      "start": "2026-12-10T12:10:00-05:00",
+      "end": "2026-12-10T12:55:00-05:00",
+      "level": "open",
+      "levelRaw": "ALL",
+      "bookingUrl": "https://booking.example/demo-api/2/2026-12-10-e5692947",
+      "tags": [
+        "barre",
+        "fitness"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "ferry-st-dance-24ab60be",
+      "key": "ferry-st-dance|4|17:30|jazz-technique",
+      "studio": "ferry-st-dance",
+      "name": "Jazz Technique",
+      "teacher": "A. Kowalczyk",
+      "start": "2026-12-10T17:30:00-05:00",
+      "end": "2026-12-10T18:30:00-05:00",
+      "level": "beg",
+      "levelRaw": "BEG",
+      "bookingUrl": "https://booking.example/demo-scrape/3/2026-12-10-a57fc1ad",
+      "tags": [
+        "dance",
+        "jazz"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "kiln-studio-ee5635f0",
+      "key": "kiln-studio|4|18:00|contemporary-flow",
+      "studio": "kiln-studio",
+      "name": "Contemporary Flow",
+      "teacher": "S. Nakamura",
+      "start": "2026-12-10T18:00:00-05:00",
+      "end": "2026-12-10T19:00:00-05:00",
+      "level": "int",
+      "levelRaw": "INT",
+      "bookingUrl": "https://booking.example/demo-api/1/2026-12-10-c2d0b5e7",
+      "tags": [
+        "contemporary",
+        "dance"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "kiln-studio-3961f858",
+      "key": "kiln-studio|4|18:45|heels-technique",
+      "studio": "kiln-studio",
+      "name": "Heels Technique (sub: Kit)",
+      "teacher": "V. Mbeki",
+      "start": "2026-12-10T18:45:00-05:00",
+      "end": "2026-12-10T19:45:00-05:00",
+      "level": "beg",
+      "levelRaw": "BEG",
+      "bookingUrl": "https://booking.example/demo-api/1/2026-12-10-91760b17",
+      "tags": [
+        "dance",
+        "heels"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "northline-movement-e29dd071",
+      "key": "northline-movement|4|19:30|hip-hop-choreo",
+      "studio": "northline-movement",
+      "name": "Hip Hop Choreo",
+      "teacher": "T. Whitfield",
+      "start": "2026-12-10T19:30:00-05:00",
+      "end": "2026-12-10T20:30:00-05:00",
+      "level": "adv",
+      "levelRaw": "INT/ADV",
+      "bookingUrl": "https://booking.example/demo-scrape/0/2026-12-10-7047d9ab",
+      "tags": [
+        "dance",
+        "hip-hop"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "meridian-yoga-e8eb216b",
+      "key": "meridian-yoga|4|20:30|yin-and-recovery",
+      "studio": "meridian-yoga",
+      "name": "Yin & Recovery",
+      "teacher": "R. Okonjo",
+      "start": "2026-12-10T20:30:00-05:00",
+      "end": "2026-12-10T21:15:00-05:00",
+      "level": "open",
+      "levelRaw": "ALL",
+      "bookingUrl": "https://booking.example/demo-api/4/2026-12-10-3c818c5e",
+      "tags": [
+        "gentle",
+        "yoga"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "meridian-yoga-c3c29fec",
+      "key": "meridian-yoga|5|07:00|sunrise-vinyasa",
+      "studio": "meridian-yoga",
+      "name": "Sunrise Vinyasa",
+      "teacher": "R. Okonjo",
+      "start": "2026-12-11T07:00:00-05:00",
+      "end": "2026-12-11T08:00:00-05:00",
+      "level": "open",
+      "levelRaw": "ALL",
+      "bookingUrl": "https://booking.example/demo-api/4/2026-12-11-4ea21bce",
+      "tags": [
+        "vinyasa",
+        "yoga"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "hollow-pilates-9526037a",
+      "key": "hollow-pilates|5|08:30|mat-pilates",
+      "studio": "hollow-pilates",
+      "name": "Mat Pilates",
+      "teacher": "K. Duarte",
+      "start": "2026-12-11T08:30:00-05:00",
+      "end": "2026-12-11T09:15:00-05:00",
+      "level": "open",
+      "levelRaw": "ALL",
+      "bookingUrl": "https://booking.example/demo-api/7/2026-12-11-e729600d",
+      "tags": [
+        "fitness",
+        "pilates"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "signal-strength-ed3cda83",
+      "key": "signal-strength|5|12:15|lunch-conditioning",
+      "studio": "signal-strength",
+      "name": "Lunch Conditioning",
+      "teacher": "P. Nyström",
+      "start": "2026-12-11T12:15:00-05:00",
+      "end": "2026-12-11T13:00:00-05:00",
+      "level": "open",
+      "levelRaw": "ALL",
+      "bookingUrl": "https://booking.example/demo-scrape/5/2026-12-11-30e7aaf2",
+      "tags": [
+        "conditioning",
+        "fitness"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "northline-movement-2e098caf",
+      "key": "northline-movement|5|17:30|friday-house-session",
+      "studio": "northline-movement",
+      "name": "Friday House Session (sub: Noa)",
+      "teacher": "D. Ferreira",
+      "start": "2026-12-11T17:30:00-05:00",
+      "end": "2026-12-11T18:30:00-05:00",
+      "level": "open",
+      "levelRaw": "ALL",
+      "bookingUrl": "https://booking.example/demo-scrape/0/2026-12-11-3d9b235d",
+      "tags": [
+        "dance",
+        "house"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "ferry-st-dance-c57acf4d",
+      "key": "ferry-st-dance|5|18:00|ballet-technique-ii",
+      "studio": "ferry-st-dance",
+      "name": "Ballet Technique II",
+      "teacher": "L. Barnes",
+      "start": "2026-12-11T18:00:00-05:00",
+      "end": "2026-12-11T19:15:00-05:00",
+      "level": "int",
+      "levelRaw": "INT",
+      "bookingUrl": "https://booking.example/demo-scrape/3/2026-12-11-64a8c3f",
+      "tags": [
+        "ballet",
+        "dance"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "parquet-ballroom-a7bf5e70",
+      "key": "parquet-ballroom|5|19:00|tango-practica",
+      "studio": "parquet-ballroom",
+      "name": "Tango Practica",
+      "teacher": "C. Reyes",
+      "start": "2026-12-11T19:00:00-05:00",
+      "end": "2026-12-11T20:00:00-05:00",
+      "level": "open",
+      "levelRaw": "ALL",
+      "bookingUrl": "https://booking.example/demo-api/6/2026-12-11-5630c41e",
+      "tags": [
+        "beginner-friendly",
+        "dance",
+        "partner",
+        "tango"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "kiln-studio-667c4e48",
+      "key": "kiln-studio|5|19:30|heels-performance",
+      "studio": "kiln-studio",
+      "name": "Heels Performance",
+      "teacher": "V. Mbeki",
+      "start": "2026-12-11T19:30:00-05:00",
+      "end": "2026-12-11T20:30:00-05:00",
+      "level": "adv",
+      "levelRaw": "ADV",
+      "bookingUrl": "https://booking.example/demo-api/1/2026-12-11-5a85abf8",
+      "tags": [
+        "dance",
+        "heels"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "meridian-yoga-fa7b946b",
+      "key": "meridian-yoga|6|08:30|weekend-vinyasa",
+      "studio": "meridian-yoga",
+      "name": "Weekend Vinyasa",
+      "teacher": "H. Lindqvist",
+      "start": "2026-12-12T08:30:00-05:00",
+      "end": "2026-12-12T09:30:00-05:00",
+      "level": "open",
+      "levelRaw": "ALL",
+      "bookingUrl": "https://booking.example/demo-api/4/2026-12-12-9c360191",
+      "tags": [
+        "vinyasa",
+        "yoga"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "ferry-st-dance-6a515b43",
+      "key": "ferry-st-dance|6|10:00|ballet-open-level",
+      "studio": "ferry-st-dance",
+      "name": "Ballet Open Level",
+      "teacher": "L. Barnes",
+      "start": "2026-12-12T10:00:00-05:00",
+      "end": "2026-12-12T11:30:00-05:00",
+      "level": "open",
+      "levelRaw": "ALL",
+      "bookingUrl": "https://booking.example/demo-scrape/3/2026-12-12-57e5a5f0",
+      "tags": [
+        "ballet",
+        "dance"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "atlas-barre-b90c4f5d",
+      "key": "atlas-barre|6|10:30|barre-burn",
+      "studio": "atlas-barre",
+      "name": "Barre Burn",
+      "teacher": "M. Delacroix",
+      "start": "2026-12-12T10:30:00-05:00",
+      "end": "2026-12-12T11:30:00-05:00",
+      "level": "int",
+      "levelRaw": "INT",
+      "bookingUrl": "https://booking.example/demo-api/2/2026-12-12-8cae059e",
+      "tags": [
+        "barre",
+        "fitness"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "kiln-studio-cf613089",
+      "key": "kiln-studio|6|12:00|contemporary-lab",
+      "studio": "kiln-studio",
+      "name": "Contemporary Lab",
+      "teacher": "S. Nakamura",
+      "start": "2026-12-12T12:00:00-05:00",
+      "end": "2026-12-12T13:15:00-05:00",
+      "level": "adv",
+      "levelRaw": "INT/ADV",
+      "bookingUrl": "https://booking.example/demo-api/1/2026-12-12-218cf40a",
+      "tags": [
+        "contemporary",
+        "dance"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "northline-movement-d01a858e",
+      "key": "northline-movement|6|14:00|tap-intermediate",
+      "studio": "northline-movement",
+      "name": "Tap Intermediate",
+      "teacher": "G. Osei",
+      "start": "2026-12-12T14:00:00-05:00",
+      "end": "2026-12-12T15:00:00-05:00",
+      "level": "int",
+      "levelRaw": "INT",
+      "bookingUrl": "https://booking.example/demo-scrape/0/2026-12-12-17536ef3",
+      "tags": [
+        "dance",
+        "tap"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "parquet-ballroom-c320886d",
+      "key": "parquet-ballroom|6|16:00|salsa-social-prep",
+      "studio": "parquet-ballroom",
+      "name": "Salsa Social Prep",
+      "teacher": "C. Reyes",
+      "start": "2026-12-12T16:00:00-05:00",
+      "end": "2026-12-12T17:30:00-05:00",
+      "level": "open",
+      "levelRaw": "ALL",
+      "bookingUrl": "https://booking.example/demo-api/6/2026-12-12-46719f13",
+      "tags": [
+        "dance",
+        "partner",
+        "salsa"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "northline-movement-37d14c22",
+      "key": "northline-movement|6|20:00|open-jam-session",
+      "studio": "northline-movement",
+      "name": "Open Jam Session",
+      "teacher": null,
+      "start": "2026-12-12T20:00:00-05:00",
+      "end": "2026-12-12T22:00:00-05:00",
+      "level": "open",
+      "levelRaw": "ALL",
+      "bookingUrl": "https://booking.example/demo-scrape/0/2026-12-12-5a3424cd",
+      "tags": [
+        "dance",
+        "fringe"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "meridian-yoga-e0246017",
+      "key": "meridian-yoga|7|10:00|slow-sunday-flow",
+      "studio": "meridian-yoga",
+      "name": "Slow Sunday Flow",
+      "teacher": "R. Okonjo",
+      "start": "2026-12-13T10:00:00-05:00",
+      "end": "2026-12-13T11:15:00-05:00",
+      "level": "open",
+      "levelRaw": "ALL",
+      "bookingUrl": "https://booking.example/demo-api/4/2026-12-13-8f448631",
+      "tags": [
+        "vinyasa",
+        "yoga"
+      ],
+      "untaggedName": false
+    },
+    {
+      "id": "hollow-pilates-7ef8c017",
+      "key": "hollow-pilates|7|16:30|reformer-reset",
+      "studio": "hollow-pilates",
+      "name": "Reformer Reset",
+      "teacher": "K. Duarte",
+      "start": "2026-12-13T16:30:00-05:00",
+      "end": "2026-12-13T17:30:00-05:00",
+      "level": "beg",
+      "levelRaw": "BEG",
+      "bookingUrl": "https://booking.example/demo-api/7/2026-12-13-d92f1ca",
       "tags": [
         "fitness",
         "pilates"
